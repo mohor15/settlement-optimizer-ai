@@ -1,0 +1,192 @@
+{
+  "experiment_metadata": {
+    "timestamp": "2026-07-27T21:57:57",
+    "run_directory": "results\\ga_vs_random\\20260727_213501",
+    "number_of_trades": 50,
+    "ga_configuration": {
+      "population_size": 10,
+      "generations": 5,
+      "elitism_count": 2,
+      "tournament_size": 3,
+      "crossover_rate": 0.9,
+      "mutation_rate": 0.1,
+      "random_seed": 42,
+      "verbose": true,
+      "report_interval": 1
+    },
+    "num_random_baselines": 30,
+    "base_random_seed": 2026,
+    "frozen_market_event_count": 6,
+    "market_scenario_reused": false,
+    "frozen_market_scenario_fingerprint": "1f882bfcc001aca07a99706e06331bf9c854d6a23986fa9a463871a68cf15a9f"
+  },
+  "fairness_validation": {
+    "checks": [
+      {
+        "name": "Identical frozen market scenario",
+        "passed": true,
+        "result": "PASS",
+        "detail": "All 30 random run(s) share the GA's frozen scenario fingerprint."
+      },
+      {
+        "name": "Identical trade set",
+        "passed": true,
+        "result": "PASS",
+        "detail": "All 30 random run(s) evaluated the identical set of trade IDs as the GA."
+      },
+      {
+        "name": "Identical simulation config",
+        "passed": true,
+        "result": "PASS",
+        "detail": "Every random run was evaluated with the exact same SimulationConfig the GA used (unmutated across runs)."
+      },
+      {
+        "name": "Identical optimisation targets",
+        "passed": true,
+        "result": "PASS",
+        "detail": "Every random run was evaluated with the exact same optimization_targets the GA used."
+      },
+      {
+        "name": "Same metrics pipeline",
+        "passed": true,
+        "result": "PASS",
+        "detail": "Every random run produced its metrics via SettlementSimulator -> MetricsEngine.compute() (the same SettlementMetrics pipeline the GA uses), through FitnessEvaluator.evaluate()."
+      },
+      {
+        "name": "Same FitnessEvaluator",
+        "passed": true,
+        "result": "PASS",
+        "detail": "src.comparison.random_baseline evaluates every random ordering via FitnessEvaluator."
+      },
+      {
+        "name": "No GAEngine",
+        "passed": true,
+        "result": "PASS",
+        "detail": "src.comparison.random_baseline does not import or reference GAEngine for any random run."
+      }
+    ],
+    "all_passed": true
+  },
+  "ga_fitness": 99.82,
+  "distribution_summary": {
+    "fitness": {
+      "metric_name": "fitness",
+      "ga_value": 99.82,
+      "random_count": 30,
+      "random_mean": 99.4059117101727,
+      "random_median": 99.55,
+      "random_std": 0.6418923133603844,
+      "random_min": 96.44794113740136,
+      "random_max": 99.775,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 30,
+      "ga_percentile": 100.0,
+      "effect_size": 0.6451055437312966
+    },
+    "peak_cash_usage": {
+      "metric_name": "peak_cash_usage",
+      "ga_value": 1469501.5346000046,
+      "random_count": 30,
+      "random_mean": 18076717.28658067,
+      "random_median": 16973188.0614305,
+      "random_std": 9805431.824031085,
+      "random_min": 1238973.3400000036,
+      "random_max": 35000000.0,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 29,
+      "ga_percentile": 96.66666666666667,
+      "effect_size": 1.6936751027404848
+    },
+    "cash_buffer": {
+      "metric_name": "cash_buffer",
+      "ga_value": 27373907.34294184,
+      "random_count": 30,
+      "random_mean": 10821665.817645203,
+      "random_median": 11870220.81611135,
+      "random_std": 9709183.602585733,
+      "random_min": -5534696.089243803,
+      "random_max": 27604435.537541837,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 29,
+      "ga_percentile": 96.66666666666667,
+      "effect_size": 1.7048026077999463
+    },
+    "liquidity_ratio": {
+      "metric_name": "liquidity_ratio",
+      "ga_value": 19.628022290832764,
+      "random_count": 30,
+      "random_mean": 3.2503715038574263,
+      "random_median": 1.6994431365886868,
+      "random_std": 4.840963066095968,
+      "random_min": 0.8418658260216056,
+      "random_max": 23.280088397658144,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 29,
+      "ga_percentile": 96.66666666666667,
+      "effect_size": 3.383138967053351
+    },
+    "dependency_blocks": {
+      "metric_name": "dependency_blocks",
+      "ga_value": 4.0,
+      "random_count": 30,
+      "random_mean": 9.566666666666666,
+      "random_median": 10.0,
+      "random_std": 1.7554512797005501,
+      "random_min": 5.0,
+      "random_max": 12.0,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 30,
+      "ga_percentile": 100.0,
+      "effect_size": 3.171074430283388
+    },
+    "borrowed_cash": {
+      "metric_name": "borrowed_cash",
+      "ga_value": 0.0,
+      "random_count": 30,
+      "random_mean": 141900.25487256705,
+      "random_median": 0.0,
+      "random_std": 557227.9806076831,
+      "random_min": 0.0,
+      "random_max": 2651763.3518950017,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 2,
+      "ga_percentile": 6.666666666666667,
+      "effect_size": 0.2546538576864324
+    },
+    "total_penalty": {
+      "metric_name": "total_penalty",
+      "ga_value": 0.0,
+      "random_count": 30,
+      "random_mean": 0.0,
+      "random_median": 0.0,
+      "random_std": 0.0,
+      "random_min": 0.0,
+      "random_max": 0.0,
+      "excluded_infinite_count": 0,
+      "ga_better_count": 0,
+      "ga_percentile": 0.0,
+      "effect_size": null
+    }
+  },
+  "interpretation": {
+    "outperformed_average": true,
+    "outperformed_best": true,
+    "ga_better_count": 30,
+    "random_count": 30,
+    "ga_percentile": 100.0,
+    "headline_lines": [
+      "Did GA outperform the average random ordering? YES",
+      "Did GA outperform the best random ordering? YES",
+      "How many random orderings did GA outperform? 30/30 (100%)"
+    ],
+    "metric_sentences": {
+      "fitness": "The GA consistently achieved higher fitness than every one of the 30 random orderings under the same frozen market scenario.",
+      "peak_cash_usage": "The GA reduced peak cash usage compared with most random orderings (97% of 30).",
+      "cash_buffer": "The GA improved the cash buffer compared with most random orderings (97% of 30).",
+      "liquidity_ratio": "The GA improved the liquidity ratio compared with most random orderings (97% of 30).",
+      "dependency_blocks": "The GA consistently reduced dependency blocking compared with every one of the 30 random orderings under the same frozen market scenario.",
+      "borrowed_cash": "The GA reduced borrowing compared with some random orderings (7% of 30).",
+      "total_penalty": "The GA did not reduced penalties compared with any of the 30 random orderings under the same frozen market scenario (total_penalty)."
+    }
+  }
+}

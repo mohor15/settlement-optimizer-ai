@@ -1,0 +1,607 @@
+{
+  "experiment_metadata": {
+    "timestamp": "2026-07-27T21:13:19",
+    "run_directory": "results\\ga_vs_random\\20260727_205911",
+    "number_of_trades": 50,
+    "ga_configuration": {
+      "population_size": 10,
+      "generations": 5,
+      "elitism_count": 2,
+      "tournament_size": 3,
+      "crossover_rate": 0.9,
+      "mutation_rate": 0.1,
+      "random_seed": 42,
+      "verbose": true,
+      "report_interval": 1
+    },
+    "random_baseline_seed": 2026,
+    "frozen_market_event_count": 6,
+    "market_scenario_reused": false,
+    "trade_sets_identical": true,
+    "frozen_market_scenario_fingerprint": "1f882bfcc001aca07a99706e06331bf9c854d6a23986fa9a463871a68cf15a9f"
+  },
+  "fairness_validation": {
+    "checks": [
+      {
+        "name": "Same market scenario",
+        "passed": true,
+        "result": "PASS",
+        "detail": "GA and random baseline scenario fingerprints match."
+      },
+      {
+        "name": "Same trade set",
+        "passed": true,
+        "result": "PASS",
+        "detail": "GA and random baseline evaluated the identical set of trade IDs."
+      },
+      {
+        "name": "Random baseline used GAEngine",
+        "passed": true,
+        "result": "PASS",
+        "detail": "src.comparison.random_baseline does not import or reference GAEngine."
+      },
+      {
+        "name": "Random baseline used FitnessEvaluator",
+        "passed": true,
+        "result": "PASS",
+        "detail": "src.comparison.random_baseline evaluates the random ordering via FitnessEvaluator."
+      },
+      {
+        "name": "Random baseline used the same frozen market events",
+        "passed": true,
+        "result": "PASS",
+        "detail": "Both sides evaluated under 6 frozen market event(s)."
+      }
+    ],
+    "all_passed": true
+  },
+  "ga_result": {
+    "trade_order": [
+      "T000016",
+      "T000039",
+      "T000017",
+      "T000024",
+      "T000045",
+      "T000035",
+      "T000007",
+      "T000014",
+      "T000040",
+      "T000019",
+      "T000006",
+      "T000004",
+      "T000001",
+      "T000011",
+      "T000034",
+      "T000027",
+      "T000010",
+      "T000028",
+      "T000032",
+      "T000041",
+      "T000033",
+      "T000044",
+      "T000049",
+      "T000022",
+      "T000002",
+      "T000047",
+      "T000020",
+      "T000023",
+      "T000013",
+      "T000015",
+      "T000031",
+      "T000003",
+      "T000005",
+      "T000048",
+      "T000029",
+      "T000025",
+      "T000008",
+      "T000012",
+      "T000043",
+      "T000037",
+      "T000038",
+      "T000050",
+      "T000021",
+      "T000009",
+      "T000036",
+      "T000018",
+      "T000026",
+      "T000046",
+      "T000042",
+      "T000030"
+    ],
+    "fitness": 99.82,
+    "score_components": {
+      "settlement_score": 100.0,
+      "liquidity_score": 100.0,
+      "risk_score": 100.0,
+      "penalty_score": 100.0,
+      "borrowing_score": 100.0,
+      "dependency_score": 94.0
+    },
+    "settlement_metrics": {
+      "total_trades": 50,
+      "settled_trades": 50,
+      "failed_trades": 0,
+      "delayed_trades": 0,
+      "settlement_rate": 100.0,
+      "failure_rate": 0.0,
+      "delay_rate": 0.0,
+      "initial_cash": 35000000.0,
+      "available_cash": 28843408.877541844,
+      "cash_inflow": 110707906.77925897,
+      "cash_outflow": 77216344.568668,
+      "net_cash_flow": 33491562.210590973,
+      "peak_cash_usage": 1469501.5346000046,
+      "cash_buffer": 27373907.34294184,
+      "borrowed_cash": 0.0,
+      "borrowing_cost": 0.0,
+      "liquidity_shortages": 0,
+      "liquidity_ratio": 19.628022290832764,
+      "dependency_blocks": 4,
+      "unresolved_dependency_blocks": 0,
+      "missed_deadlines": 0,
+      "total_penalty": 0.0,
+      "borrowing_events": false,
+      "market_events": 6,
+      "market_stress_events": 2,
+      "custodian_outages": 1,
+      "liquidity_injections": 1,
+      "market_recoveries": 1,
+      "processed_market_events": 6,
+      "disruptive_market_events": 4
+    },
+    "liquidity_assessment": {
+      "risk_level": "LOW",
+      "reasons": [
+        "No liquidity shortages.",
+        "No borrowing required.",
+        "Liquidity ratio within acceptable limits."
+      ],
+      "recommendation": "Current liquidity position is acceptable."
+    },
+    "risk_assessment": {
+      "risk_level": "MEDIUM",
+      "reasons": [
+        "2 market stress event(s)."
+      ],
+      "recommendation": "Increase operational monitoring."
+    }
+  },
+  "random_result": {
+    "random_seed": 2026,
+    "trade_order": [
+      "T000038",
+      "T000024",
+      "T000030",
+      "T000025",
+      "T000023",
+      "T000014",
+      "T000017",
+      "T000043",
+      "T000031",
+      "T000005",
+      "T000028",
+      "T000020",
+      "T000002",
+      "T000047",
+      "T000018",
+      "T000003",
+      "T000049",
+      "T000019",
+      "T000012",
+      "T000009",
+      "T000013",
+      "T000045",
+      "T000011",
+      "T000026",
+      "T000035",
+      "T000022",
+      "T000034",
+      "T000044",
+      "T000004",
+      "T000046",
+      "T000010",
+      "T000050",
+      "T000006",
+      "T000001",
+      "T000016",
+      "T000029",
+      "T000032",
+      "T000041",
+      "T000037",
+      "T000027",
+      "T000036",
+      "T000040",
+      "T000039",
+      "T000015",
+      "T000007",
+      "T000042",
+      "T000048",
+      "T000033",
+      "T000021",
+      "T000008"
+    ],
+    "fitness": 99.55,
+    "score_components": {
+      "settlement_score": 100.0,
+      "liquidity_score": 100.0,
+      "risk_score": 100.0,
+      "penalty_score": 100.0,
+      "borrowing_score": 100.0,
+      "dependency_score": 85.0
+    },
+    "settlement_metrics": {
+      "total_trades": 50,
+      "settled_trades": 50,
+      "failed_trades": 0,
+      "delayed_trades": 0,
+      "settlement_rate": 100.0,
+      "failure_rate": 0.0,
+      "delay_rate": 0.0,
+      "initial_cash": 35000000.0,
+      "available_cash": 28843408.877541844,
+      "cash_inflow": 110707906.77925897,
+      "cash_outflow": 77216344.568668,
+      "net_cash_flow": 33491562.210590973,
+      "peak_cash_usage": 16781528.315619998,
+      "cash_buffer": 12061880.561921846,
+      "borrowed_cash": 0.0,
+      "borrowing_cost": 0.0,
+      "liquidity_shortages": 0,
+      "liquidity_ratio": 1.718759360593804,
+      "dependency_blocks": 10,
+      "unresolved_dependency_blocks": 0,
+      "missed_deadlines": 0,
+      "total_penalty": 0.0,
+      "borrowing_events": false,
+      "market_events": 6,
+      "market_stress_events": 2,
+      "custodian_outages": 1,
+      "liquidity_injections": 1,
+      "market_recoveries": 1,
+      "processed_market_events": 6,
+      "disruptive_market_events": 4
+    },
+    "liquidity_assessment": {
+      "risk_level": "LOW",
+      "reasons": [
+        "No liquidity shortages.",
+        "No borrowing required.",
+        "Liquidity ratio within acceptable limits."
+      ],
+      "recommendation": "Current liquidity position is acceptable."
+    },
+    "risk_assessment": {
+      "risk_level": "MEDIUM",
+      "reasons": [
+        "2 market stress event(s)."
+      ],
+      "recommendation": "Increase operational monitoring."
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "metric": "fitness",
+        "ga_value": 99.82,
+        "random_value": 99.55,
+        "difference": -0.269999999999996,
+        "percentage_change": -0.2704868763774755,
+        "better": "Better"
+      },
+      {
+        "metric": "settlement_score",
+        "ga_value": 100.0,
+        "random_value": 100.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "liquidity_score",
+        "ga_value": 100.0,
+        "random_value": 100.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "risk_score",
+        "ga_value": 100.0,
+        "random_value": 100.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "penalty_score",
+        "ga_value": 100.0,
+        "random_value": 100.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "borrowing_score",
+        "ga_value": 100.0,
+        "random_value": 100.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "dependency_score",
+        "ga_value": 94.0,
+        "random_value": 85.0,
+        "difference": -9.0,
+        "percentage_change": -9.574468085106384,
+        "better": "Better"
+      },
+      {
+        "metric": "total_trades",
+        "ga_value": 50,
+        "random_value": 50,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "settled_trades",
+        "ga_value": 50,
+        "random_value": 50,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "failed_trades",
+        "ga_value": 0,
+        "random_value": 0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "delayed_trades",
+        "ga_value": 0,
+        "random_value": 0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "settlement_rate",
+        "ga_value": 100.0,
+        "random_value": 100.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Equal"
+      },
+      {
+        "metric": "failure_rate",
+        "ga_value": 0.0,
+        "random_value": 0.0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "delay_rate",
+        "ga_value": 0.0,
+        "random_value": 0.0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "initial_cash",
+        "ga_value": 35000000.0,
+        "random_value": 35000000.0,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "available_cash",
+        "ga_value": 28843408.877541844,
+        "random_value": 28843408.877541844,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "cash_inflow",
+        "ga_value": 110707906.77925897,
+        "random_value": 110707906.77925897,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "cash_outflow",
+        "ga_value": 77216344.568668,
+        "random_value": 77216344.568668,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "net_cash_flow",
+        "ga_value": 33491562.210590973,
+        "random_value": 33491562.210590973,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "peak_cash_usage",
+        "ga_value": 1469501.5346000046,
+        "random_value": 16781528.315619998,
+        "difference": 15312026.781019993,
+        "percentage_change": 1041.987804741415,
+        "better": "Better"
+      },
+      {
+        "metric": "cash_buffer",
+        "ga_value": 27373907.34294184,
+        "random_value": 12061880.561921846,
+        "difference": -15312026.781019993,
+        "percentage_change": -55.93657708119658,
+        "better": "Better"
+      },
+      {
+        "metric": "borrowed_cash",
+        "ga_value": 0.0,
+        "random_value": 0.0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "borrowing_cost",
+        "ga_value": 0.0,
+        "random_value": 0.0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "liquidity_shortages",
+        "ga_value": 0,
+        "random_value": 0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "liquidity_ratio",
+        "ga_value": 19.628022290832764,
+        "random_value": 1.718759360593804,
+        "difference": -17.90926293023896,
+        "percentage_change": -91.24333906327105,
+        "better": "Better"
+      },
+      {
+        "metric": "dependency_blocks",
+        "ga_value": 4,
+        "random_value": 10,
+        "difference": 6.0,
+        "percentage_change": 150.0,
+        "better": "Better"
+      },
+      {
+        "metric": "unresolved_dependency_blocks",
+        "ga_value": 0,
+        "random_value": 0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "missed_deadlines",
+        "ga_value": 0,
+        "random_value": 0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "total_penalty",
+        "ga_value": 0.0,
+        "random_value": 0.0,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "borrowing_events",
+        "ga_value": false,
+        "random_value": false,
+        "difference": 0.0,
+        "percentage_change": null,
+        "better": "Equal"
+      },
+      {
+        "metric": "market_events",
+        "ga_value": 6,
+        "random_value": 6,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "market_stress_events",
+        "ga_value": 2,
+        "random_value": 2,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "custodian_outages",
+        "ga_value": 1,
+        "random_value": 1,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "liquidity_injections",
+        "ga_value": 1,
+        "random_value": 1,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "market_recoveries",
+        "ga_value": 1,
+        "random_value": 1,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "processed_market_events",
+        "ga_value": 6,
+        "random_value": 6,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      },
+      {
+        "metric": "disruptive_market_events",
+        "ga_value": 4,
+        "random_value": 4,
+        "difference": 0.0,
+        "percentage_change": 0.0,
+        "better": "Neutral"
+      }
+    ]
+  },
+  "interpretation": {
+    "answers": {
+      "improved_overall_fitness": "YES",
+      "improved_settlement_success": "NO CHANGE",
+      "reduced_dependency_blocking": "YES",
+      "reduced_peak_cash_usage": "YES",
+      "improved_cash_buffer": "YES",
+      "improved_liquidity_ratio": "YES",
+      "reduced_borrowing": "NO CHANGE",
+      "reduced_penalties": "NO CHANGE"
+    },
+    "lines": [
+      "Did GA improve overall fitness? YES",
+      "Did GA improve settlement success? NO CHANGE",
+      "Did GA reduce dependency blocking? YES",
+      "Did GA reduce peak cash usage? YES",
+      "Did GA improve cash buffer? YES",
+      "Did GA improve liquidity ratio? YES",
+      "Did GA reduce borrowing? NO CHANGE",
+      "Did GA reduce penalties? NO CHANGE"
+    ],
+    "ga_better_metric_count": 4,
+    "random_better_metric_count": 0,
+    "equal_or_neutral_metric_count": 26,
+    "fitness_verdict": "GA higher"
+  }
+}
